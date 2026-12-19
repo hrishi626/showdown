@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { background: #07070a; color: #f3f3f7; }
+body {
+  margin: 0; min-height: 100vh; font-family: 'Archivo', system-ui, sans-serif;
+  background:
+    radial-gradient(900px 500px at 8% -10%, rgba(109,76,255,.18), transparent 60%),
+    radial-gradient(800px 500px at 100% 0%, rgba(31,107,255,.14), transparent 60%),
+    #07070a;
+  background-attachment: fixed;
+}
+.display { font-stretch: 112%; font-weight: 900; letter-spacing: -0.02em; line-height: .95; }
+:focus-visible { outline: 2px solid #c6ff1a; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
